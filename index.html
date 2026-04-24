@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GSAP Animated Landing Page</title>
+    <meta name="description" content="A landing page built with GSAP and ScrollTrigger featuring hero animations, horizontal scrolling, and pinning.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="smooth-wrapper">
+        <div id="smooth-content">
+            
+            <section id="hero" class="section">
+                <div class="container">
+                    <div class="hero-content">
+                        <h1 class="hero-title">Animate Your Ideas</h1>
+                        <p class="hero-subtitle">Create Immersive experiences with GSAP</p>
+                    </div>
+                    <div class="floating-boxes">
+                        <div class="box box-1"></div>
+                        <div class="box box-2"></div>
+                        <div class="box box-3"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="features" class="section">
+                <div class="container">
+                    <div class="features-wrapper">
+                        <div class="feature-card" id="feature-1">
+                            <h3>Speed</h3>
+                            <p>We deliver our services in speed</p>
+                        </div>
+                        <div class="feature-card" id="feature-2">
+                            <h3>Control</h3>
+                            <p>We deliver our services in control</p>
+                        </div>
+                        <div class="feature-card" id="feature-3">
+                            <h3>Creativity</h3>
+                            <p>We deliver our services in creativity</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="gallery" class="section pin-section">
+                <div class="horizontal-container">
+                    <div class="panel panel-1">
+                        <div class="panel-inner">
+                            <h2>Infinite Motion</h2>
+                            <div class="image-placeholder" id="img-1"></div>
+                            <p>Fluid animations that captivate your audience from the first frame.</p>
+                        </div>
+                    </div>
+                    <div class="panel panel-2">
+                        <div class="panel-inner">
+                            <h2>Precision Engine</h2>
+                            <div class="image-placeholder" id="img-2"></div>
+                            <p>Pixel-perfect control over every transition and interaction.</p>
+                        </div>
+                    </div>
+                    <div class="panel panel-3">
+                        <div class="panel-inner">
+                            <h2>Dynamic Flow</h2>
+                            <div class="image-placeholder" id="img-3"></div>
+                            <p>Seamless transitions between states that feel natural and organic.</p>
+                        </div>
+                    </div>
+                    <div class="panel panel-4">
+                        <div class="panel-inner">
+                            <h2>Future Bound</h2>
+                            <div class="image-placeholder" id="img-4"></div>
+                            <p>Pushing the boundaries of what's possible on the modern web.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cta" class="section pin-section">
+                <div class="cta-container">
+                    <h2 class="cta-title">Ready to Build?</h2>
+                    <button class="cta-button">Get Started</button>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
